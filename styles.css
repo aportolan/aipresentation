@@ -415,6 +415,26 @@ a { color: inherit; }
 .risk p { font-size: 10.5px; color: var(--muted); line-height: 1.45; }
 .risk em { font-family: var(--serif); font-style: italic; font-size: 0.95rem; color: var(--muted); text-align: right; }
 
+.bookref {
+  display: grid;
+  grid-template-columns: 7px 1fr auto;
+  gap: 0.7rem;
+  align-items: center;
+  margin-top: 0.7rem;
+  border: 1.5px solid var(--ink);
+  border-radius: 10px;
+  background: var(--white);
+  padding: 0.45rem 0.7rem;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.bookref:hover { background: var(--yellow); }
+.bookref__spine { width: 7px; align-self: stretch; min-height: 36px; background: var(--orange); border-radius: 2px; }
+.bookref__label { display: block; font-family: var(--mono); font-size: 7px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.1rem; }
+.bookref b { display: block; font-size: 12px; letter-spacing: -0.01em; }
+.bookref__meta { display: block; font-family: var(--mono); font-size: 7.5px; color: var(--muted); margin-top: 0.1rem; }
+.bookref__arrow { font-size: 13px; color: var(--muted); }
+
 /* ---------- rules ---------- */
 
 .rules { display: grid; gap: 0.6rem; counter-reset: rule; }
