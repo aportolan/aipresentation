@@ -615,6 +615,44 @@ a { color: inherit; }
 .decidim__panel { border: 1px solid var(--line); border-radius: 16px; padding: clamp(1rem, 2vw, 1.4rem); background: var(--bg-2); }
 .panel__label { font-family: var(--mono); font-size: 8px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--dim); }
 
+.flow-mini { display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; margin-top: 1rem; }
+.flow-mini > div { display: grid; grid-template-columns: 26px 1fr; gap: 0.1rem 0.6rem; background: var(--bg); padding: 0.55rem 0.7rem; }
+.flow-mini span { grid-row: span 2; font-family: var(--mono); font-size: 8px; color: var(--teal); padding-top: 0.15rem; }
+.flow-mini b { font-size: 11px; font-weight: 600; }
+.flow-mini small { font-size: 9.5px; color: var(--dim); line-height: 1.4; }
+
+.mock-comment {
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: #0a1420;
+  padding: 0.9rem 1rem 1rem;
+  margin-top: 1.1rem;
+  max-width: 700px;
+}
+.mock-comment__head {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--mono);
+  font-size: 7.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--dim);
+  margin-bottom: 0.6rem;
+}
+.mock-comment p { font-size: 11px; color: var(--muted); line-height: 1.55; }
+.mock-comment b { color: var(--ink); font-weight: 600; }
+.mock-comment code { font-family: var(--mono); font-size: 10px; color: var(--teal); background: rgba(94,234,212,.08); padding: 0.05rem 0.3rem; border-radius: 3px; }
+.mock-comment__box {
+  margin-top: 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 0.7rem 0.8rem;
+  font-size: 10.5px;
+  color: var(--dim);
+  background: rgba(255,255,255,.02);
+}
+.mock-comment__foot { display: flex; justify-content: space-between; margin-top: 0.55rem; font-family: var(--mono); font-size: 7.5px; color: var(--dim); letter-spacing: 0.04em; }
+
 /* ---------- steps ---------- */
 
 .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; margin-top: 1rem; }
