@@ -298,6 +298,22 @@ a { color: inherit; }
 .livesteps b { display: block; font-size: 13px; letter-spacing: -0.01em; }
 .livesteps p { font-size: 10.8px; color: var(--muted); line-height: 1.45; margin-top: 0.1rem; }
 
+.promptbar {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: 0.8rem;
+  align-items: start;
+  margin-top: 1rem;
+  border: 1.5px solid var(--ink);
+  border-left: 6px solid var(--orange);
+  border-radius: 10px;
+  background: var(--white);
+  padding: 0.6rem 0.8rem;
+}
+.promptbar__label { font-family: var(--mono); font-size: 7.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--orange); padding-top: 0.15rem; }
+.promptbar p { font-size: 11.2px; line-height: 1.55; color: var(--ink); }
+
 /* ---------- AI zoo ---------- */
 
 .zoo { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.6rem; }
