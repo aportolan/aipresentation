@@ -275,6 +275,27 @@ a { color: inherit; }
 .card h3 { font-size: clamp(1rem, 1.4vw, 1.2rem); font-weight: 600; letter-spacing: -0.02em; margin: 1rem 0 0.4rem; }
 .card p { font-size: 11.5px; line-height: 1.5; opacity: 0.85; }
 
+/* ---------- AI zoo ---------- */
+
+.zoo { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.6rem; }
+.animal {
+  border: 1.5px solid var(--ink);
+  border-radius: 14px;
+  padding: 0.75rem 0.85rem;
+  background: var(--white);
+  display: flex;
+  flex-direction: column;
+  min-height: clamp(140px, 20vh, 165px);
+}
+.animal--yellow { background: var(--yellow); }
+.animal--lime { background: var(--lime); }
+.animal--soft { background: var(--soft); }
+.animal--blue { background: var(--blue); color: var(--white); }
+.animal__id { font-family: var(--mono); font-size: 8px; opacity: 0.65; margin-bottom: 0.45rem; }
+.animal h3 { font-size: clamp(0.86rem, 1.15vw, 0.98rem); letter-spacing: -0.02em; line-height: 1.2; margin-bottom: 0.25rem; }
+.animal p { font-size: 10.2px; line-height: 1.45; opacity: 0.82; }
+.animal__aka { margin-top: auto; padding-top: 0.45rem; font-family: var(--mono); font-size: 7px; letter-spacing: 0.04em; text-transform: uppercase; opacity: 0.6; }
+
 /* ---------- versus ---------- */
 
 .versus { display: grid; grid-template-columns: 1fr 60px 1fr; align-items: stretch; gap: 0.6rem; }
