@@ -275,6 +275,29 @@ a { color: inherit; }
 .card h3 { font-size: clamp(1rem, 1.4vw, 1.2rem); font-weight: 600; letter-spacing: -0.02em; margin: 1rem 0 0.4rem; }
 .card p { font-size: 11.5px; line-height: 1.5; opacity: 0.85; }
 
+/* ---------- live build ---------- */
+
+.livebuild { display: grid; grid-template-columns: 1.02fr 0.98fr; gap: clamp(1.6rem, 4vw, 3.6rem); align-items: center; }
+.urlchip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.4rem;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 0.2rem;
+}
+.urlchip:hover { color: var(--orange); border-color: var(--orange); }
+
+.livesteps { display: grid; gap: 0.5rem; }
+.livesteps li { display: grid; grid-template-columns: 34px 1fr; gap: 0.7rem; border-top: 1.5px solid var(--ink); padding-top: 0.55rem; }
+.livesteps li > span { font-family: var(--mono); font-size: 9px; color: var(--orange); padding-top: 0.15rem; }
+.livesteps b { display: block; font-size: 13px; letter-spacing: -0.01em; }
+.livesteps p { font-size: 10.8px; color: var(--muted); line-height: 1.45; margin-top: 0.1rem; }
+
 /* ---------- AI zoo ---------- */
 
 .zoo { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.6rem; }
