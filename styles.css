@@ -608,6 +608,19 @@ a { color: inherit; }
 }
 .decidim__credit { font-size: 11.5px; color: var(--muted); max-width: 46ch; }
 .decidim__credit strong { color: var(--ink); font-weight: 600; }
+.micro-link {
+  display: inline-block;
+  margin-top: 0.65rem;
+  font-family: var(--mono);
+  font-size: 8px;
+  letter-spacing: 0.05em;
+  color: var(--dim);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 0.15rem;
+  transition: color 0.2s, border-color 0.2s;
+}
+.micro-link:hover { color: var(--teal); border-color: rgba(94, 234, 212, 0.45); }
 .mini-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.3rem; border-top: 1px solid var(--line); padding-top: 0.9rem; }
 .mini-stats span { display: block; font-family: var(--mono); font-size: 7.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--dim); margin-bottom: 0.25rem; }
 .mini-stats b { font-size: 10.5px; font-weight: 500; color: var(--ink); }
