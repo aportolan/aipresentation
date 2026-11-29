@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>AI, Agents &amp; Civic Infrastructure — IntelliForge AI</title>
-  <meta name="description" content="Presentation deck: what AI is now, the neural networks that matter, industrial use, and the Keystone agent platform with Decidim and MCP." />
-  <meta name="theme-color" content="#060a10" />
+  <title>AI, minus the jargon — IntelliForge AI</title>
+  <meta name="description" content="A short, plain-language talk about AI, agents, and what we built — for every department." />
+  <meta name="theme-color" content="#f3efe6" />
   <link rel="canonical" href="https://aipresentation.intelliforge-ai.com/" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -21,613 +21,322 @@
       <span class="chrome__mark" aria-hidden="true">IF</span>
       <span class="chrome__name">IntelliForge AI</span>
       <span class="chrome__sep" aria-hidden="true"></span>
-      <span class="chrome__doc">AI Briefing · 2026</span>
+      <span class="chrome__doc">AI, minus the jargon</span>
     </div>
     <div class="chrome__actions">
       <button class="chrome__btn" data-action="overview" type="button">Overview <kbd>O</kbd></button>
       <button class="chrome__btn" data-action="notes" type="button">Notes <kbd>N</kbd></button>
       <button class="chrome__btn chrome__btn--icon" data-action="fullscreen" type="button" aria-label="Toggle fullscreen">
-        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 3H3v4M13 3h4v4M7 17H3v-4M13 17h4v-4"/></svg>
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 3H3v4M13 3h4v4M7 17H3v-4M13 17h4v-4"/></svg>
       </button>
     </div>
   </header>
 
   <main class="deck" id="deck" aria-live="polite">
 
-    <!-- 01 COVER -->
-    <section class="slide slide--cover is-active" data-title="AI, agents &amp; civic infrastructure">
+    <!-- 01 -->
+    <section class="slide slide--cover is-active" data-title="AI, minus the jargon">
       <div class="slide__inner cover">
-        <div class="cover__copy">
-          <p class="kicker"><span class="dot"></span> IntelliForge AI · Internal briefing</p>
-          <h1 class="display">AI, agents<br />&amp; <em>civic</em><br />infrastructure.</h1>
-          <p class="lede">From the networks that matter to a working agent platform
-            running inside a national participatory platform.</p>
-          <div class="cover__meta">
-            <span>November 2026</span><span class="tick" aria-hidden="true">◆</span>
-            <span>Keystone · Decidim · MCP</span>
-          </div>
-        </div>
-        <div class="cover__art" aria-hidden="true">
-          <svg class="net" viewBox="0 0 560 560">
-            <defs>
-              <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#5eead4" stop-opacity=".28" />
-                <stop offset="100%" stop-color="#5eead4" stop-opacity="0" />
-              </radialGradient>
-            </defs>
-            <circle cx="280" cy="280" r="250" fill="url(#glow)" />
-            <g fill="none" stroke="rgba(140,160,190,.28)" stroke-width="1">
-              <circle cx="280" cy="280" r="190" />
-              <circle cx="280" cy="280" r="130" />
-              <circle cx="280" cy="280" r="70" stroke="rgba(94,234,212,.5)" />
-            </g>
-            <g class="net__links" stroke="rgba(124,156,255,.5)" stroke-width="1.2">
-              <path d="M280 90 L430 200 L390 400 L170 400 L130 200 Z" />
-              <path d="M280 90 L280 210 M430 200 L280 210 M390 400 L280 210 M170 400 L280 210 M130 200 L280 210" />
-              <path d="M280 210 L470 280 L390 400 M280 210 L90 280 L170 400 M280 210 L280 470" />
-            </g>
-            <g class="net__nodes" fill="#060a10" stroke="#5eead4" stroke-width="2">
-              <circle cx="280" cy="90" r="7" /><circle cx="430" cy="200" r="7" />
-              <circle cx="390" cy="400" r="7" /><circle cx="170" cy="400" r="7" />
-              <circle cx="130" cy="200" r="7" /><circle cx="470" cy="280" r="6" />
-              <circle cx="90" cy="280" r="6" /><circle cx="280" cy="470" r="6" />
-            </g>
-            <g class="net__core" fill="#5eead4">
-              <circle cx="280" cy="210" r="10" />
-              <circle cx="280" cy="210" r="22" fill="none" stroke="#5eead4" stroke-opacity=".4" />
-              <circle cx="280" cy="210" r="38" fill="none" stroke="#5eead4" stroke-opacity=".18" />
-            </g>
-          </svg>
-          <div class="cover__badge">18 slides · 3 acts</div>
-        </div>
-      </div>
-      <aside class="slide__notes" hidden>
-        <p>This is not a product pitch first — it is a short explanation of the landscape,
-          then the systems we actually run.</p>
-        <p>Three acts: what AI is now, which networks matter and where industry uses them,
-          then our stack: Keystone, Decidim, MCP and AI administration.</p>
-      </aside>
-    </section>
-
-    <!-- 02 AGENDA -->
-    <section class="slide" data-title="Three acts, one thread">
-      <div class="slide__inner">
-        <p class="kicker"><span class="dot"></span> Agenda</p>
-        <h2 class="title">Three acts,<br /><em>one thread.</em></h2>
-        <div class="agenda">
-          <article class="agenda__item">
-            <span class="agenda__num">01</span>
-            <h3>The landscape</h3>
-            <p>What “AI” currently describes, what a model is not, and how a model becomes an agent.</p>
-            <span class="agenda__time">~10 min</span>
-          </article>
-          <article class="agenda__item">
-            <span class="agenda__num">02</span>
-            <h3>The machinery</h3>
-            <p>The neural architectures that matter, and the industrial patterns that survive production.</p>
-            <span class="agenda__time">~15 min</span>
-          </article>
-          <article class="agenda__item">
-            <span class="agenda__num">03</span>
-            <h3>The build</h3>
-            <p>Keystone, the modified Decidim installation, the Decidim MCP server and AI administration.</p>
-            <span class="agenda__time">~20 min</span>
-          </article>
-        </div>
-      </div>
-      <aside class="slide__notes" hidden>
-        <p>Set expectations: no math, no vendor names for their own sake. Everything connects
-          to systems we run in production.</p>
-      </aside>
-    </section>
-
-    <!-- 03 WHAT AI IS -->
-    <section class="slide" data-title="AI is not a brain. It is a pipeline.">
-      <div class="slide__inner">
-        <p class="kicker"><span class="dot"></span> Act I · Definitions</p>
-        <h2 class="title">AI is not a brain.<br /><em>It is a pipeline.</em></h2>
-        <p class="lede lede--narrow">What we call AI today is narrow, statistical and generative:
-          a trained function that predicts the next token, pixel or decision. Capability comes
-          from the system built around it, not from the model alone.</p>
-        <div class="pipeline">
-          <div class="pipe"><span class="pipe__k">Data</span><small>corpora, sensors, documents</small></div>
-          <div class="pipe__arrow" aria-hidden="true">→</div>
-          <div class="pipe"><span class="pipe__k">Model</span><small>parameters learned from patterns</small></div>
-          <div class="pipe__arrow" aria-hidden="true">→</div>
-          <div class="pipe"><span class="pipe__k">System</span><small>retrieval, tools, memory, policy</small></div>
-          <div class="pipe__arrow" aria-hidden="true">→</div>
-          <div class="pipe pipe--accent"><span class="pipe__k">Product</span><small>a workflow someone trusts</small></div>
-        </div>
-        <div class="grid3 facts">
-          <div><strong>No understanding</strong><p>It maps inputs to outputs. Meaning is in the data and the interface, not in the machine.</p></div>
-          <div><strong>No intent</strong><p>Goals, permissions and stopping conditions are designed by us.</p></div>
-          <div><strong>No free lunch</strong><p>Quality is bought with data, evaluation and careful failure handling.</p></div>
-        </div>
-      </div>
-      <aside class="slide__notes" hidden>
-        <p>Kill two myths: it is not general intelligence, and it is not magic. A model is a
-          component. The engineering is in context, tools, guardrails and UX.</p>
-        <p>This framing explains why two teams with the same model get very different results.</p>
-      </aside>
-    </section>
-
-    <!-- 04 AGENT LOOP -->
-    <section class="slide" data-title="From model to agent">
-      <div class="slide__inner split split--60">
         <div>
-          <p class="kicker"><span class="dot"></span> Act I · Agents</p>
-          <h2 class="title">A model with tools,<br /><em>memory and a stopping rule.</em></h2>
-          <p class="lede">An agent is not a new kind of intelligence. It is a loop: the model
-            proposes an action, a tool executes it, the result returns as context, and the
-            loop repeats until the goal is met or a guardrail stops it.</p>
-          <ul class="ticks">
-            <li><span>Tools</span> mail, files, search, databases, MCP servers</li>
-            <li><span>Memory</span> the thread, the workspace, the user’s preferences</li>
-            <li><span>Policy</span> what it may touch, spend and say</li>
-          </ul>
-          <p class="aside-note">The hard part is not the loop. It is the boundary.</p>
+          <p class="kicker"><span class="dot"></span> IntelliForge AI · 2026</p>
+          <h1 class="display">AI,<br />minus the<br /><em>jargon.</em></h1>
+          <p class="lede">A field guide for every department — from finance to the front desk.
+            No maths. A few jokes. One working system.</p>
+          <p class="cover__foot">12 slides · questions at the end (or anytime, honestly)</p>
         </div>
-        <div class="loop" aria-label="Agent loop diagram">
-          <div class="loop__ring" aria-hidden="true"></div>
-          <div class="loop__node loop__node--1"><b>01</b><span>Goal</span><small>what the user asked</small></div>
-          <div class="loop__node loop__node--2"><b>02</b><span>Plan</span><small>choose a next step</small></div>
-          <div class="loop__node loop__node--3"><b>03</b><span>Act</span><small>call a tool</small></div>
-          <div class="loop__node loop__node--4"><b>04</b><span>Observe</span><small>read the result</small></div>
-          <div class="loop__core">MEMORY<br /><span>+ policy</span></div>
+        <div class="chatmock" aria-hidden="true">
+          <div class="chatmock__head"><span class="chatmock__dot"></span> New assistant</div>
+          <div class="bubble bubble--user">Summarise this 60-page report and flag the risks.</div>
+          <div class="bubble bubble--ai">Done. Three risks, two typos, one existential question.</div>
+          <div class="bubble bubble--ai bubble--small">…probably.</div>
+          <div class="chatmock__foot">reads everything · never rests · occasionally invents a footnote</div>
         </div>
       </div>
       <aside class="slide__notes" hidden>
-        <p>The loop is simple. The discipline is in tool permissions, identity and what happens
-          when a tool returns something hostile.</p>
-        <p>MCP — Model Context Protocol — is the standard we use to expose tools consistently.</p>
+        <p>Open with the joke: everyone has used a chatbot, nobody trusts it. That tension is the talk.</p>
+        <p>Promise: by the end, you'll know what it is, what it's good for, and what we built.</p>
       </aside>
     </section>
 
-    <!-- 05 NETWORK FAMILIES -->
-    <section class="slide" data-title="The networks that matter">
+    <!-- 02 -->
+    <section class="slide" data-title="It's an intern. A very confident one.">
       <div class="slide__inner">
-        <p class="kicker"><span class="dot"></span> Act II · Architectures</p>
-        <h2 class="title title--sm">Six families.<br /><em>Six different jobs.</em></h2>
-        <div class="nn-grid">
-          <article class="nn">
-            <svg viewBox="0 0 64 64" class="nn__glyph" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="10" y="12" width="44" height="40" rx="4"/><path d="M18 20h28M18 28h28M18 36h28M18 44h28M26 20v24M34 20v24M42 20v24"/></g></svg>
-            <h3>Transformer</h3>
-            <p>The default for language and multimodal work. Attention lets every token weigh every other token.</p>
-            <span class="nn__when">Use for: text, code, documents, multimodal</span>
+        <p class="kicker"><span class="dot"></span> The mental model</p>
+        <h2 class="title">It's an intern.<br /><em>A very confident one.</em></h2>
+        <div class="three">
+          <article class="card card--yellow">
+            <span class="card__num">01</span>
+            <h3>Read everything</h3>
+            <p>Books, forums, code, your old documents. It has seen more text than any of us ever will.</p>
           </article>
-          <article class="nn">
-            <svg viewBox="0 0 64 64" class="nn__glyph" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="8" y="14" width="14" height="14" rx="2"/><rect x="25" y="14" width="14" height="14" rx="2"/><rect x="42" y="14" width="14" height="14" rx="2"/><rect x="16" y="38" width="32" height="12" rx="2"/><path d="M15 28v10M32 28v10M49 28v10"/></g></svg>
-            <h3>Convolutional</h3>
-            <p>Local patterns with weight sharing. Still the efficient choice for images, video and signals at the edge.</p>
-            <span class="nn__when">Use for: vision, inspection, sensors</span>
+          <article class="card card--paper">
+            <span class="card__num">02</span>
+            <h3>Never says “I don't know”</h3>
+            <p>It guesses with perfect grammar. Confidence is a style, not a signal.</p>
           </article>
-          <article class="nn">
-            <svg viewBox="0 0 64 64" class="nn__glyph" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="16" cy="18" r="5"/><circle cx="48" cy="18" r="5"/><circle cx="32" cy="34" r="5"/><circle cx="14" cy="48" r="5"/><circle cx="50" cy="48" r="5"/><path d="M21 20l8 11M43 20l-8 11M27 37l-9 8M37 37l9 8M21 48h22"/></g></svg>
-            <h3>Graph</h3>
-            <p>Learns over relationships rather than grids: molecules, supply chains, social and civic networks.</p>
-            <span class="nn__when">Use for: relations, molecules, fraud rings</span>
-          </article>
-          <article class="nn">
-            <svg viewBox="0 0 64 64" class="nn__glyph" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 40c6-14 12 10 18-4s12 8 18-6 10 2 12-6"/><path d="M8 52h48" stroke-dasharray="3 4"/></g></svg>
-            <h3>Diffusion</h3>
-            <p>Learns to remove noise, then generates images, audio, video and molecules by denoising step by step.</p>
-            <span class="nn__when">Use for: generative media, design, simulation</span>
-          </article>
-          <article class="nn">
-            <svg viewBox="0 0 64 64" class="nn__glyph" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10 46l10-8 8 6 10-16 8 6 8-12"/><path d="M10 54h44" stroke-dasharray="3 4"/><circle cx="46" cy="16" r="3"/></g></svg>
-            <h3>Reinforcement</h3>
-            <p>Optimises decisions from feedback rather than labels: control, robotics, routing, game-like strategy.</p>
-            <span class="nn__when">Use for: control, scheduling, optimisation</span>
-          </article>
-          <article class="nn">
-            <svg viewBox="0 0 64 64" class="nn__glyph" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 32c8 0 8-16 16-16s8 32 16 32 8-16 16-16"/><path d="M8 44h48M8 20h48" stroke-opacity=".3"/></g></svg>
-            <h3>State-space &amp; MoE</h3>
-            <p>Long sequences at lower cost, and sparse mixtures that activate only part of a large model.</p>
-            <span class="nn__when">Use for: long context, efficient scale</span>
+          <article class="card card--blue">
+            <span class="card__num">03</span>
+            <h3>No memory of yesterday</h3>
+            <p>Every conversation starts fresh unless you give it context — or a system that remembers.</p>
           </article>
         </div>
+        <p class="punch">Brilliant. Fast. Occasionally inventing a footnote.</p>
       </div>
       <aside class="slide__notes" hidden>
-        <p>Don’t present these as a hierarchy. They are tools with different inductive biases.</p>
-        <p>Transformers dominate language; CNNs still win at the edge; GNNs are underused in
-          public-sector data; diffusion owns media; RL is how control is learned.</p>
+        <p>The intern analogy does most of the work: eager, well-read, needs supervision, will not
+          tell you when it's out of its depth.</p>
+        <p>If the audience remembers one slide, this is it.</p>
       </aside>
     </section>
 
-    <!-- 06 TRANSFORMERS -->
-    <section class="slide" data-title="Why transformers won">
+    <!-- 03 -->
+    <section class="slide" data-title="It doesn't know. It recognises.">
+      <div class="slide__inner">
+        <p class="kicker"><span class="dot"></span> How it works</p>
+        <h2 class="title">It doesn't know.<br /><em>It recognises.</em></h2>
+        <div class="versus">
+          <article class="versus__side">
+            <span class="versus__tag">A database</span>
+            <h3>Looks it up</h3>
+            <p>Ask for the invoice total and it finds the row. Exact, repeatable, boring in a good way.</p>
+          </article>
+          <div class="versus__mid" aria-hidden="true">vs</div>
+          <article class="versus__side versus__side--accent">
+            <span class="versus__tag">A model</span>
+            <h3>Pattern-matches</h3>
+            <p>Ask for a summary and it produces the shape of one. Usually right, sometimes beautifully wrong.</p>
+          </article>
+        </div>
+        <p class="punch punch--small">Facts need a source. Drafts need an editor. That's the whole rule.</p>
+      </div>
+      <aside class="slide__notes" hidden>
+        <p>This is the only “technical” idea in the talk. Databases retrieve; models generate.</p>
+        <p>Practical translation: use it to draft, look up the number yourself.</p>
+      </aside>
+    </section>
+
+    <!-- 04 -->
+    <section class="slide" data-title="Give it hands: the agent">
       <div class="slide__inner split">
         <div>
-          <p class="kicker"><span class="dot"></span> Act II · The default</p>
-          <h2 class="title">One architecture,<br /><em>every modality.</em></h2>
-          <p class="lede">Attention let models train in parallel, scale with data and reuse the
-            same block for text, images, audio and code. That generality is why “AI” and
-            “transformer” now sound like the same thing.</p>
-          <div class="grid2 mini">
-            <div><strong>Scales</strong><p>More data and compute keep improving capability — with diminishing returns.</p></div>
-            <div><strong>Composes</strong><p>One block, many modalities, fine-tuning and tool use on top.</p></div>
-            <div><strong>Costs</strong><p>Context and inference are expensive; long tasks need budgeting.</p></div>
-            <div><strong>Fails</strong><p>Fluent but ungrounded. Retrieval and evaluation are not optional.</p></div>
+          <p class="kicker"><span class="dot"></span> The next step</p>
+          <h2 class="title">Give it hands,<br /><em>and it's an agent.</em></h2>
+          <p class="lede">A chatbot talks. An agent <strong>does</strong>: it opens the file, searches
+            the inbox, updates the record, then tells you what happened.</p>
+          <div class="chips">
+            <span>inbox</span><span>calendar</span><span>files</span><span>database</span><span>web</span>
           </div>
+          <p class="punch punch--small">Autocomplete with a driving licence.</p>
         </div>
-        <figure class="attention" aria-label="Attention matrix illustration">
-          <div class="attention__grid" aria-hidden="true"></div>
-          <figcaption><span>Attention</span> every token weighs every other token — the matrix is the model’s working memory.</figcaption>
-        </figure>
+        <div class="loop3" aria-label="Agent loop">
+          <div class="loop3__step"><b>1</b><span>You ask</span><small>“Find the contract and summarise it.”</small></div>
+          <div class="loop3__arrow" aria-hidden="true">↓</div>
+          <div class="loop3__step"><b>2</b><span>It uses a tool</span><small>Search, open, read, write.</small></div>
+          <div class="loop3__arrow" aria-hidden="true">↓</div>
+          <div class="loop3__step loop3__step--dark"><b>3</b><span>You check</span><small>The answer comes with the source.</small></div>
+        </div>
       </div>
       <aside class="slide__notes" hidden>
-        <p>Keep this non-technical: attention is a learned weighting. Parallel training made
-          scale practical; scale made generality useful.</p>
-        <p>The failure mode matters more than the architecture: fluent output is not evidence.</p>
+        <p>“Hands” is the metaphor: tools are what turn text into action. The third step is the
+          important one — the human check is part of the loop, not an afterthought.</p>
       </aside>
     </section>
 
-    <!-- 07 INDUSTRY -->
-    <section class="slide" data-title="Where it actually pays">
+    <!-- 05 -->
+    <section class="slide" data-title="Weirdly good / confidently bad">
       <div class="slide__inner">
-        <p class="kicker"><span class="dot"></span> Act II · Industry</p>
-        <h2 class="title title--sm">Where it pays.<br /><em>And where it doesn’t.</em></h2>
-        <div class="sectors">
-          <article class="sector">
-            <span class="sector__tag">Health</span>
-            <h3>Imaging, documentation, discovery</h3>
-            <p>Triage and reporting support; literature and molecule search. Human sign-off stays.</p>
+        <p class="kicker"><span class="dot"></span> Expectations</p>
+        <h2 class="title">Weirdly good at.<br /><em>Confidently bad at.</em></h2>
+        <div class="goodbad">
+          <article class="gb gb--good">
+            <span class="gb__label">Actually useful</span>
+            <ul>
+              <li>First drafts that beat a blank page</li>
+              <li>Summaries of messy text</li>
+              <li>Translation and tone changes</li>
+              <li>“Explain this like I'm new”</li>
+            </ul>
           </article>
-          <article class="sector">
-            <span class="sector__tag">Manufacturing</span>
-            <h3>Inspection and uptime</h3>
-            <p>Visual quality control, predictive maintenance, scheduling and digital twins.</p>
-          </article>
-          <article class="sector">
-            <span class="sector__tag">Energy</span>
-            <h3>Forecasting and control</h3>
-            <p>Demand and yield forecasting, grid balancing, fusion plasma control research.</p>
-          </article>
-          <article class="sector">
-            <span class="sector__tag">Finance</span>
-            <h3>Risk and document ops</h3>
-            <p>Fraud signals, KYC document intelligence, reporting — under strict audit trails.</p>
-          </article>
-          <article class="sector">
-            <span class="sector__tag">Public sector</span>
-            <h3>Casework and participation</h3>
-            <p>Translation, summarisation, case triage and civic deliberation support.</p>
-          </article>
-          <article class="sector">
-            <span class="sector__tag">Software</span>
-            <h3>Build and operate</h3>
-            <p>Code generation, test synthesis, incident triage and migration assistance.</p>
+          <article class="gb gb--bad">
+            <span class="gb__label">Handle with care</span>
+            <ul>
+              <li>Exact numbers and dates</li>
+              <li>Today's news without a source</li>
+              <li>Confidential judgement calls</li>
+              <li>Admitting it doesn't know</li>
+            </ul>
           </article>
         </div>
-        <p class="footnote">Pattern: the value lands where the output is checked, the context is proprietary,
-          and the workflow already exists.</p>
+        <p class="punch punch--small">It will apologise beautifully — and then do it again.</p>
       </div>
       <aside class="slide__notes" hidden>
-        <p>Name the pattern, not the vendor. The industries that succeed treat AI as a workflow
-          change, not a model purchase.</p>
-        <p>In the public sector the constraint is legitimacy: explainability, audit and appeal.</p>
+        <p>Ask the room which column their last AI experience fell into. It usually gets a laugh
+          and makes the point better than a definition.</p>
       </aside>
     </section>
 
-    <!-- 08 THREE PATTERNS -->
-    <section class="slide" data-title="Three patterns that survive production">
+    <!-- 06 -->
+    <section class="slide" data-title="Where it earns its seat">
       <div class="slide__inner">
-        <p class="kicker"><span class="dot"></span> Act II · Patterns</p>
-        <h2 class="title">Three patterns that survive<br /><em>contact with production.</em></h2>
-        <div class="patterns">
-          <article class="pattern">
-            <span class="pattern__n">01</span>
-            <h3>Document intelligence</h3>
-            <p class="pattern__flow">Input → extract → verify → route</p>
-            <p>Turns unstructured paper into structured decisions. Success is measured in exceptions handled, not tokens generated.</p>
+        <p class="kicker"><span class="dot"></span> Everyday use</p>
+        <h2 class="title">Where it already<br /><em>earns its seat.</em></h2>
+        <div class="depts">
+          <article class="dept">
+            <span class="dept__tag">HR</span>
+            <h3>“Shortlist, don't decide.”</h3>
+            <p>Summarise CVs and applications. A human still chooses the person.</p>
           </article>
-          <article class="pattern">
-            <span class="pattern__n">02</span>
-            <h3>Predictive operations</h3>
-            <p class="pattern__flow">Sensor → model → alert → action</p>
-            <p>Forecasts and anomaly detection where the cost of downtime is high and the feedback loop is fast.</p>
+          <article class="dept">
+            <span class="dept__tag">Finance</span>
+            <h3>“Extract, then reconcile.”</h3>
+            <p>Pull totals and dates out of invoices and PDFs. The ledger stays the source of truth.</p>
           </article>
-          <article class="pattern">
-            <span class="pattern__n">03</span>
-            <h3>Decision support</h3>
-            <p class="pattern__flow">Question → context → draft → human</p>
-            <p>Assists a professional without taking accountability. The interface must show sources and uncertainty.</p>
+          <article class="dept">
+            <span class="dept__tag">Marketing</span>
+            <h3>“Twenty drafts before lunch.”</h3>
+            <p>Subject lines, variants, translations. Taste still comes from a human.</p>
+          </article>
+          <article class="dept">
+            <span class="dept__tag">Legal &amp; ops</span>
+            <h3>“Summarise, don't sign.”</h3>
+            <p>Contract summaries and clause flags. The signature remains a person's job.</p>
           </article>
         </div>
+        <p class="punch punch--small">Same trick everywhere: turn mess into a first draft.</p>
       </div>
       <aside class="slide__notes" hidden>
-        <p>These three cover most of what clients actually buy. Each has a human checkpoint and
-          a measurable exception rate.</p>
+        <p>Pick the department of whoever is in the room and expand that card for thirty seconds.</p>
+        <p>Every example ends with a human decision — that is the pattern, not a limitation.</p>
       </aside>
     </section>
 
-    <!-- 09 PRODUCTION LAYERS -->
-    <section class="slide" data-title="The model is a fifth of the product">
-      <div class="slide__inner">
-        <p class="kicker"><span class="dot"></span> Act II · Engineering</p>
-        <h2 class="title">The model is<br /><em>a fifth of the product.</em></h2>
-        <p class="lede lede--narrow">A demo needs a prompt. A product needs identity, context, tools,
-          policy and an interface that makes failure obvious.</p>
-        <div class="layers">
-          <div class="layer layer--1"><span>05</span><b>UX</b><small>shows sources, uncertainty and the next action</small></div>
-          <div class="layer layer--2"><span>04</span><b>Policy</b><small>who may do what, what is logged, when to stop</small></div>
-          <div class="layer layer--3"><span>03</span><b>Tools</b><small>real systems, typed inputs, untrusted outputs</small></div>
-          <div class="layer layer--4"><span>02</span><b>Context</b><small>retrieval, memory, the user’s own data</small></div>
-          <div class="layer layer--5"><span>01</span><b>Model</b><small>capable, replaceable, never the whole story</small></div>
-        </div>
-      </div>
-      <aside class="slide__notes" hidden>
-        <p>This is the bridge to our work: we spend most of our time on layers 2–5.</p>
-      </aside>
-    </section>
-
-    <!-- 10 ACT III DIVIDER -->
-    <section class="slide slide--divider" data-title="Act III — What we built">
-      <div class="slide__inner">
-        <p class="kicker"><span class="dot"></span> Act III</p>
-        <h2 class="display display--divider">What we<br /><em>built.</em></h2>
-        <div class="divider__row">
-          <span>Keystone</span><span>Decidim</span><span>MCP</span><span>AI administration</span>
-        </div>
-      </div>
-      <aside class="slide__notes" hidden>
-        <p>Transition from general landscape to our stack. Everything that follows runs on
-          infrastructure we operate.</p>
-      </aside>
-    </section>
-
-    <!-- 11 KEYSTONE -->
-    <section class="slide" data-title="Keystone — one agent, your accounts, your token">
+    <!-- 07 -->
+    <section class="slide" data-title="Keystone — one assistant each">
       <div class="slide__inner split split--media">
         <div>
-          <p class="kicker"><span class="dot"></span> Our platform</p>
-          <h2 class="title title--sm">Keystone.<br /><em>One agent, your accounts.</em></h2>
-          <p class="lede">A private, multi-user agent hub. Every user brings their own model
-            token, connects the accounts they choose, and gets one agent across browser,
-            voice and Element/Matrix.</p>
-          <div class="chips">
-            <span class="chip">Claude</span><span class="chip">OpenAI</span>
-            <span class="chip">OpenRouter</span><span class="chip">Bedrock</span>
-          </div>
-          <ul class="ticks ticks--tight">
-            <li><span>Mail &amp; files</span> Gmail, Outlook, Calendar, Drive, OneDrive</li>
-            <li><span>MCP</span> per-user catalog, credentials, discovery, stdio + HTTP</li>
-            <li><span>Briefings</span> 24-hour digest by email or Matrix</li>
-            <li><span>Voice</span> browser STT, server TTS, optional Whisper</li>
+          <p class="kicker"><span class="dot"></span> What we built</p>
+          <h2 class="title">Keystone.<br /><em>One assistant each.</em></h2>
+          <p class="lede">Everyone gets their own agent, their own accounts and their own model
+            token. Admins approve who joins. Nobody shares a password or a credit card.</p>
+          <ul class="bullets">
+            <li><b>Your accounts</b> mail, calendar, files — only yours.</li>
+            <li><b>Your budget</b> your token, your usage, no shared bill.</li>
+            <li><b>Your trace</b> every tool call is visible, not magic.</li>
           </ul>
+          <p class="punch punch--small">No shared passwords. No shared credit card.</p>
         </div>
-        <figure class="shot shot--tilt">
-          <img src="assets/chat.jpg" alt="Keystone chat with tool trace" />
-          <figcaption>Real tool use, with an inspectable trace.</figcaption>
+        <figure class="shot">
+          <img src="assets/chat.jpg" alt="Keystone chat with a visible tool trace" />
+          <figcaption>Real tool use — with the receipt.</figcaption>
         </figure>
       </div>
       <aside class="slide__notes" hidden>
-        <p>Keystone is the base platform for everything else in this deck. Provider-agnostic,
-          per-user tokens, admin approval.</p>
-        <p>Point at the tool trace: the point is inspectability, not magic.</p>
+        <p>Keystone is the platform under everything else. The selling point for a mixed audience
+          is simple: it is personal, approved and auditable.</p>
       </aside>
     </section>
 
-    <!-- 12 KEYSTONE SECURITY -->
-    <section class="slide" data-title="Keystone — the boundary is the product">
-      <div class="slide__inner">
-        <p class="kicker"><span class="dot"></span> Our platform · Security</p>
-        <h2 class="title">The boundary<br /><em>is the product.</em></h2>
-        <div class="security">
-          <article><span class="sec__n">01</span><h3>Per-user tokens</h3><p>Encrypted at rest. No shared agent identity, no hidden cost centre. A shared token arrives inactive and never replaces an active one.</p></article>
-          <article><span class="sec__n">02</span><h3>Admin approval</h3><p>Registration is request-based. Roles, disable/enable and audit log live in one control room.</p></article>
-          <article><span class="sec__n">03</span><h3>Untrusted tool output</h3><p>Everything a tool returns is data, never instruction. Tool traces make the loop inspectable.</p></article>
-          <article><span class="sec__n">04</span><h3>Public mode</h3><p>In civic contexts the agent runs without mailbox or drive access — public sources only.</p></article>
-        </div>
-        <div class="security__strip">
-          <figure class="shot shot--small"><img src="assets/mcp.jpg" alt="MCP source catalog with per-user toggles" /><figcaption>Per-user MCP sources</figcaption></figure>
-          <figure class="shot shot--small"><img src="assets/admin.jpg" alt="Keystone admin approval screen" /><figcaption>Admin control room</figcaption></figure>
-        </div>
-      </div>
-      <aside class="slide__notes" hidden>
-        <p>This is the part clients underestimate. Identity and permission are the product;
-          the model is replaceable.</p>
-      </aside>
-    </section>
-
-    <!-- 13 DECIDIM -->
-    <section class="slide" data-title="A modified Decidim — hello, @superhrvoje">
-      <div class="slide__inner split split--60">
-        <div>
-          <p class="kicker"><span class="dot"></span> Civic platform</p>
-          <h2 class="title">A modified<br /><em>Decidim.</em></h2>
-          <p class="lede">We run a production Decidim installation — participatory processes,
-            proposals, debates, budgets and accountability — with an agent woven into the
-            platform itself.</p>
-          <p class="decidim__tag">@superhrvoje</p>
-          <p class="decidim__credit">The agent borrows its name from <strong>Super Hrvoje</strong> —
-            Croatia’s first comic-book superhero (1992) and the cult thrash bar in Voltino that
-            keeps the name alive. A local nod, not a vendor product.</p>
-          <a class="micro-link" href="https://hr.wikipedia.org/wiki/Super_Hrvoje" target="_blank" rel="noopener">Super Hrvoje on Wikipedia <span aria-hidden="true">↗</span></a>
-          <div class="mini-stats">
-            <div><span>Production</span><b>voltino.intelliforge-ai.com</b></div>
-            <div><span>Base</span><b>Decidim 0.31.x</b></div>
-            <div><span>Languages</span><b>Croatian · English</b></div>
-          </div>
-        </div>
-        <div class="decidim__panel">
-          <span class="panel__label">What changed</span>
-          <ul class="ticks ticks--tight">
-            <li><span>Account widget</span> request and open the agent from “My account”</li>
-            <li><span>Signed login</span> 15-minute JWT, no password shared</li>
-            <li><span>Personal tokens</span> each participant brings their own model</li>
-            <li><span>Threaded replies</span> a real Decidim bot user answers in-thread</li>
-            <li><span>Localisation</span> Croatian on Croatian pages, English elsewhere</li>
-          </ul>
-          <div class="flow-mini">
-            <div><span>01</span><b>My account</b><small>Request the agent from the account panel.</small></div>
-            <div><span>02</span><b>Approved</b><small>An administrator links the personal account.</small></div>
-            <div><span>03</span><b>Personal token</b><small>The participant adds their own model.</small></div>
-            <div><span>04</span><b>Threaded reply</b><small>The bot answers inside the conversation.</small></div>
-          </div>
-        </div>
-      </div>
-      <aside class="slide__notes" hidden>
-        <p>Decidim is not a demo — it is a live participatory platform. We modified the account
-          area, comments and proposal forms.</p>
-        <p>@superhrvoje is deliberately local: Croatia’s first comic-book superhero from 1992,
-          and the cult thrash bar in Voltino. It makes the agent feel like part of the
-          neighbourhood rather than a vendor product.</p>
-      </aside>
-    </section>
-
-    <!-- 14 PARTICIPANT FLOW -->
-    <section class="slide" data-title="The participant experience">
-      <div class="slide__inner">
-        <p class="kicker"><span class="dot"></span> Civic platform · Flow</p>
-        <h2 class="title title--sm">Ask in the thread.<br /><em>Get a sourced answer.</em></h2>
-        <ol class="steps">
-          <li><span>01</span><div><b>Sign in to Decidim</b><p>The account page offers the Keystone agent panel.</p></div></li>
-          <li><span>02</span><div><b>Request access</b><p>An administrator approves; Keystone links a personal account by email.</p></div></li>
-          <li><span>03</span><div><b>Add your own token</b><p>Costs stay with the person asking. No shared secret.</p></div></li>
-          <li><span>04</span><div><b>Write @superhrvoje</b><p>The bot replies in the thread — facts, sources, counter-misinformation.</p></div></li>
-        </ol>
-        <div class="guardrails">
-          <span class="guardrails__label">Guardrails</span>
-          <span>approved users only</span><span>6 questions / minute</span><span>public tools only</span><span>no personal mail or files</span>
-        </div>
-        <div class="mock-comment">
-          <div class="mock-comment__head"><span>Keystone Agent</span><span>Public thread</span></div>
-          <p><b>Ask Keystone Agent</b> — type <code>@superhrvoje</code> followed by your question
-            in this comment or proposal. The agent replies in the thread with facts, sources and context.</p>
-          <div class="mock-comment__box">What do you think about this proposal?</div>
-          <div class="mock-comment__foot"><span>0 comments</span><span>Sorted by: Oldest</span></div>
-        </div>
-      </div>
-      <aside class="slide__notes" hidden>
-        <p>Walk the flow once. Emphasise that the agent cannot touch private mail in this mode,
-          and that every answer is attributable to a real participant and a real token.</p>
-      </aside>
-    </section>
-
-    <!-- 15 MCP -->
-    <section class="slide" data-title="MCP for Decidim — the bridge">
-      <div class="slide__inner split split--60">
-        <div>
-          <p class="kicker"><span class="dot"></span> Interoperability</p>
-          <h2 class="title">MCP for Decidim.<br /><em>The bridge.</em></h2>
-          <p class="lede">A Model Context Protocol server over Decidim’s GraphQL API. Any
-            compatible agent can read processes and assemblies — or, with a token, act as an
-            administrator.</p>
-          <div class="code">
-            <div class="code__head"><span>decidim-mcp</span><span>Node · GraphQL · stdio</span></div>
-            <pre><code>list_processes      → processes, dates, slugs
-get_process         → one process + description
-list_assemblies     → assemblies
-graphql             → escape hatch, scoped by token</code></pre>
-          </div>
-          <p class="aside-note">Why MCP: one contract for tools, reusable across agents and vendors.</p>
-        </div>
-        <div class="mcp__side">
-          <figure class="shot shot--flush">
-            <img src="assets/mcp.jpg" alt="MCP source catalog in Keystone" />
-          </figure>
-          <div class="mcp__facts">
-            <div><b>Read</b><span>processes · assemblies · results</span></div>
-            <div><b>Write</b><span>proposals · debates · surveys · pages</span></div>
-            <div><b>Auth</b><span>API token, scoped</span></div>
-          </div>
-        </div>
-      </div>
-      <aside class="slide__notes" hidden>
-        <p>MCP turns an integration into a reusable capability. The same server works from
-          Keystone, from a desktop agent or from a script.</p>
-      </aside>
-    </section>
-
-    <!-- 16 AI ADMIN -->
-    <section class="slide" data-title="AI administration — with a human in the loop">
-      <div class="slide__inner">
-        <p class="kicker"><span class="dot"></span> Civic platform · Administration</p>
-        <h2 class="title">AI administration.<br /><em>Human accountability.</em></h2>
-        <p class="lede lede--narrow">The MCP server can do real administrative work — not just
-          read. Every action is still a deliberate, logged decision by an administrator.</p>
-        <div class="admin-grid">
-          <div class="admin-action"><b>Answer a proposal</b><span>official answer, state, cost</span></div>
-          <div class="admin-action"><b>Open a debate</b><span>title, description, dates</span></div>
-          <div class="admin-action"><b>Add a survey question</b><span>single, multiple, open text</span></div>
-          <div class="admin-action"><b>Publish a page</b><span>rich-text process page</span></div>
-          <div class="admin-action"><b>Record a result</b><span>accountability progress</span></div>
-          <div class="admin-action"><b>Configure budgets</b><span>workflow, rule, threshold</span></div>
-        </div>
-        <p class="footnote">The agent drafts and executes; the administrator approves. Nothing
-          anonymous, nothing unattributed.</p>
-        <div class="gov">
-          <div><span>Draft</span><p>The agent prepares the answer, debate, page or result from existing content.</p></div>
-          <div><span>Review</span><p>An administrator checks facts, tone and legal constraints.</p></div>
-          <div><span>Publish + log</span><p>The action is attributed and recorded; the public record stays accountable.</p></div>
-        </div>
-      </div>
-      <aside class="slide__notes" hidden>
-        <p>This is the newest layer. The MCP toolset includes write operations, so the demo can
-          show a proposal being answered or a debate created from the agent.</p>
-        <p>Do not oversell autonomy: the governance value is the audit trail.</p>
-      </aside>
-    </section>
-
-    <!-- 17 ARCHITECTURE -->
-    <section class="slide" data-title="End to end — identity, tools, evidence">
-      <div class="slide__inner">
-        <p class="kicker"><span class="dot"></span> The whole picture</p>
-        <h2 class="title title--sm">Identity, tools,<br /><em>evidence.</em></h2>
-        <div class="arch">
-          <div class="arch__row">
-            <div class="node"><b>Participant</b><small>Decidim session</small></div>
-            <span class="arch__arrow" aria-hidden="true">→</span>
-            <div class="node"><b>Decidim</b><small>widget · Rails worker</small></div>
-            <span class="arch__arrow" aria-hidden="true">→</span>
-            <div class="node node--accent"><b>Keystone</b><small>agent loop · policy</small></div>
-            <span class="arch__arrow" aria-hidden="true">→</span>
-            <div class="node"><b>MCP</b><small>tools · GraphQL</small></div>
-            <span class="arch__arrow" aria-hidden="true">→</span>
-            <div class="node"><b>LLM</b><small>user’s own token</small></div>
-          </div>
-          <div class="arch__return"><span>threaded reply · sources · audit trail</span></div>
-        </div>
-        <div class="arch__notes">
-          <div><span>Identity</span><p>Signed JWT, approved account, personal token.</p></div>
-          <div><span>Boundary</span><p>Public mode; tool output treated as data.</p></div>
-          <div><span>Evidence</span><p>Sources in the answer; trace in the platform.</p></div>
-        </div>
-      </div>
-      <aside class="slide__notes" hidden>
-        <p>One diagram to close the technical story: identity on the left, model on the right,
-          policy and evidence in the middle.</p>
-      </aside>
-    </section>
-
-    <!-- 18 CLOSE -->
-    <section class="slide slide--close" data-title="What we learned">
+    <!-- 08 -->
+    <section class="slide" data-title="Decidim got a mascot: @superhrvoje">
       <div class="slide__inner split">
         <div>
-          <p class="kicker"><span class="dot"></span> Close</p>
-          <h2 class="title">Four things<br /><em>we would repeat.</em></h2>
-          <ul class="principles">
-            <li><span>01</span>Own the identity, not just the prompt.</li>
-            <li><span>02</span>Make the boundary visible to the user.</li>
-            <li><span>03</span>Prefer tools with typed contracts.</li>
-            <li><span>04</span>Measure exceptions, not enthusiasm.</li>
-          </ul>
+          <p class="kicker"><span class="dot"></span> Civic platform</p>
+          <h2 class="title">Our city platform<br /><em>got a mascot.</em></h2>
+          <div class="badge">@superhrvoje</div>
+          <p class="lede">On our Decidim installation, residents debate real proposals. Now they
+            can tag <strong>@superhrvoje</strong> and get a sourced answer inside the thread.</p>
+          <p class="story">The name is a local joke with a Wikipedia page: Croatia's first
+            comic-book superhero (1992), and a cult thrash bar in Voltino. The only AI in the
+            building with its own mythology.</p>
         </div>
-        <div class="close__panel">
-          <span class="panel__label">Thank you</span>
-          <p class="close__big">Questions,<br />or a demo?</p>
-          <div class="close__links">
-            <a href="https://www.intelliforge-ai.com" target="_blank" rel="noopener">intelliforge-ai.com <span aria-hidden="true">↗</span></a>
-            <a href="https://voltino.intelliforge-ai.com" target="_blank" rel="noopener">voltino.intelliforge-ai.com <span aria-hidden="true">↗</span></a>
-            <a href="https://github.com/aportolan" target="_blank" rel="noopener">github.com/aportolan <span aria-hidden="true">↗</span></a>
-          </div>
-          <p class="close__note">Keystone · Decidim · MCP · AI administration</p>
+        <div class="thread" aria-label="Example thread">
+          <div class="thread__head">Parking in Voltino · proposal</div>
+          <div class="bubble bubble--user">@superhrvoje is the parking claim actually true?</div>
+          <div class="bubble bubble--ai">Partly — the study covers two streets, not the whole neighbourhood. Here's the page.</div>
+          <div class="thread__foot">answers are public · approved users only</div>
         </div>
       </div>
       <aside class="slide__notes" hidden>
-        <p>Close on principles, then offer the live demo: ask @superhrvoje a question in Decidim,
-          or show the MCP admin tools answering a proposal.</p>
+        <p>Tell the Super Hrvoje story properly — comic hero, thrash bar, local nickname. It is
+          the most human moment in the deck.</p>
+        <p>Then the serious bit: the bot replies in the thread, with sources, under a real identity.</p>
+      </aside>
+    </section>
+
+    <!-- 09 -->
+    <section class="slide" data-title="It can do the paperwork. You still sign.">
+      <div class="slide__inner">
+        <p class="kicker"><span class="dot"></span> Administration</p>
+        <h2 class="title">It can do the paperwork.<br /><em>You still sign it.</em></h2>
+        <p class="lede lede--narrow">The assistant is connected to the platform through a standard
+          plug — MCP. That means it can file things, not just talk about them.</p>
+        <div class="paperwork">
+          <div class="pw"><b>Answer a proposal</b><span>draft + official state</span></div>
+          <div class="pw"><b>Open a debate</b><span>title, text, dates</span></div>
+          <div class="pw"><b>Publish a page</b><span>process information</span></div>
+        </div>
+        <div class="signature">
+          <span>Draft</span><i aria-hidden="true">→</i><span>Human review</span><i aria-hidden="true">→</i><span>Publish + log</span>
+        </div>
+        <p class="punch punch--small">The agent drafts. The administrator decides. Nothing anonymous.</p>
+      </div>
+      <aside class="slide__notes" hidden>
+        <p>MCP in one sentence: a standard plug that lets assistants use tools instead of guessing.</p>
+        <p>Do not oversell autonomy — the governance is the feature.</p>
+      </aside>
+    </section>
+
+    <!-- 10 -->
+    <section class="slide" data-title="What could go wrong">
+      <div class="slide__inner">
+        <p class="kicker"><span class="dot"></span> Adults in the room</p>
+        <h2 class="title">What could go wrong.<br /><em>And what we do.</em></h2>
+        <div class="risks">
+          <div class="risk"><span>01</span><div><b>It makes things up</b><p>Sources in the answer, a human check before publishing.</p></div><em>“Sounds right” is not a source.</em></div>
+          <div class="risk"><span>02</span><div><b>It sees too much</b><p>Per-user tokens, public mode in civic use, least access by default.</p></div><em>Context, not secrets.</em></div>
+          <div class="risk"><span>03</span><div><b>It does too much</b><p>Approvals, rate limits and an audit trail on every action.</p></div><em>Hands, but no blank cheques.</em></div>
+        </div>
+      </div>
+      <aside class="slide__notes" hidden>
+        <p>The three A's: assumptions, access, actions. Each has a control and a joke on the right.</p>
+      </aside>
+    </section>
+
+    <!-- 11 -->
+    <section class="slide" data-title="Three rules for Monday">
+      <div class="slide__inner">
+        <p class="kicker"><span class="dot"></span> Takeaway</p>
+        <h2 class="title">Three rules<br /><em>for Monday.</em></h2>
+        <ol class="rules">
+          <li><span>1</span><p>Never send the first draft unread.<em>You are still the editor.</em></p></li>
+          <li><span>2</span><p>Give it context, not secrets.<em>If it shouldn't be in an email, it shouldn't be in a prompt.</em></p></li>
+          <li><span>3</span><p>Keep a human on the signature.<em>Speed is fine. Accountability is not optional.</em></p></li>
+        </ol>
+      </div>
+      <aside class="slide__notes" hidden>
+        <p>Land these three. If the audience forgets everything else, this is the slide to photograph.</p>
+      </aside>
+    </section>
+
+    <!-- 12 -->
+    <section class="slide slide--close" data-title="Give it a task, not a promotion">
+      <div class="slide__inner split">
+        <div>
+          <p class="kicker"><span class="dot"></span> Thank you</p>
+          <h2 class="display display--close">Give it a task,<br /><em>not a promotion.</em></h2>
+          <p class="lede">Questions — or should we ask @superhrvoje something embarrassing?</p>
+        </div>
+        <div class="closecard">
+          <span class="closecard__label">Find us</span>
+          <a href="https://www.intelliforge-ai.com" target="_blank" rel="noopener">intelliforge-ai.com <span aria-hidden="true">↗</span></a>
+          <a href="https://voltino.intelliforge-ai.com" target="_blank" rel="noopener">voltino.intelliforge-ai.com <span aria-hidden="true">↗</span></a>
+          <a href="https://hr.wikipedia.org/wiki/Super_Hrvoje" target="_blank" rel="noopener">The Super Hrvoje lore <span aria-hidden="true">↗</span></a>
+          <span class="closecard__note">Keystone · Decidim · MCP · AI administration</span>
+        </div>
+      </div>
+      <aside class="slide__notes" hidden>
+        <p>Close with the line, then offer the live demo. Keep it short — the deck is twelve slides
+          for a reason.</p>
       </aside>
     </section>
 
@@ -635,7 +344,7 @@ graphql             → escape hatch, scoped by token</code></pre>
 
   <footer class="hud">
     <div class="hud__left">
-      <span class="hud__count"><b id="current">01</b><i>/</i><span id="total">18</span></span>
+      <span class="hud__count"><b id="current">01</b><i>/</i><span id="total">12</span></span>
       <span class="hud__section" id="section-label">Cover</span>
     </div>
     <div class="hud__bar" aria-hidden="true"><span id="progress"></span></div>
