@@ -435,6 +435,7 @@ a { color: inherit; }
 }
 .fancycard__label { font-family: var(--mono); font-size: 7.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
 .fancycard__quote { font-size: clamp(0.95rem, 1.25vw, 1.08rem); line-height: 1.5; letter-spacing: -0.01em; margin: 0.8rem 0 1rem; }
+.fancycard__quote--small { font-family: var(--serif); font-style: italic; font-size: 1rem; color: var(--muted); margin-top: -0.4rem; }
 .fancycard__meta { display: flex; gap: 0.4rem; }
 .fancycard__meta span { font-family: var(--mono); font-size: 8px; color: var(--blue); }
 .fancycard__note { margin-top: 0.75rem; font-family: var(--mono); font-size: 8.5px; letter-spacing: 0.02em; color: var(--muted); }
