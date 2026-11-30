@@ -408,6 +408,51 @@ a { color: inherit; }
 .dept h3 { font-size: 1rem; letter-spacing: -0.02em; margin: 0.3rem 0 0.25rem; }
 .dept p { font-size: 10.8px; color: var(--muted); line-height: 1.5; }
 
+/* ---------- Kiro ---------- */
+
+.definition {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.5rem 0.75rem;
+  background: var(--lime);
+  border: 1.5px solid var(--ink);
+  border-radius: 8px;
+  font-size: 12px;
+  line-height: 1.45;
+}
+.definition i { font-family: var(--serif); font-size: 1.05em; }
+
+.fancycard {
+  position: relative;
+  justify-self: center;
+  width: min(100%, 420px);
+  background: var(--white);
+  border: 2px solid var(--ink);
+  border-radius: 14px;
+  padding: 1.1rem 1.2rem 1.4rem;
+  box-shadow: 9px 9px 0 var(--ink);
+  transform: rotate(1.2deg);
+}
+.fancycard__label { font-family: var(--mono); font-size: 7.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.fancycard__quote { font-size: clamp(0.95rem, 1.25vw, 1.08rem); line-height: 1.5; letter-spacing: -0.01em; margin: 0.8rem 0 1rem; }
+.fancycard__meta { display: flex; gap: 0.4rem; }
+.fancycard__meta span { font-family: var(--mono); font-size: 8px; color: var(--blue); }
+.fancycard__stamp {
+  position: absolute;
+  right: 1rem;
+  bottom: -0.7rem;
+  border: 2px dashed var(--orange);
+  color: var(--orange);
+  border-radius: 4px;
+  padding: 0.2rem 0.45rem;
+  font-family: var(--mono);
+  font-size: 7.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  background: var(--paper);
+  transform: rotate(-7deg);
+}
+
 /* ---------- shots ---------- */
 
 .shot { border: 2px solid var(--ink); border-radius: 16px; overflow: hidden; background: var(--white); box-shadow: 7px 7px 0 var(--ink); }
